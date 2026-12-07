@@ -4,7 +4,9 @@ Free local bridge: AI agents attach to your Chrome browser and read the active t
 read/write the clipboard, and inject text — with your explicit approval on every action.
 Version 0.6.0. Made by YardWork (https://yardwork.dev).
 
-**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/agentbridge-%E2%80%94-connect-ai/empaehmlgclgkljpjeaemefoeafalfal)** ·
+**Install [0.6.0 from the release](https://github.com/yardworkdev/agentbridge/releases/tag/v0.6.0)** ·
+[Chrome Web Store](https://chromewebstore.google.com/detail/agentbridge-%E2%80%94-connect-ai/empaehmlgclgkljpjeaemefoeafalfal)
+(still serves 0.3.0 — read [Install](#install)) ·
 [MIT licensed](LICENSE) · [Protocol](PROTOCOL.md) · [Privacy](https://yardwork.dev/agentbridge/privacy.html)
 
 ## What it is
@@ -39,7 +41,13 @@ Every agent action requires an explicit human approval in the extension.
 
 ## Install
 
-Two ways in: the **Chrome Web Store** (normal use), or loading this folder unpacked (development).
+Two ways in: the **0.6.0 release** (use this today), or the **Chrome Web Store** (behind — see the note).
+
+> **The store listing is three months behind.** It still serves 0.3.0, updated 22 August 2026. In that
+> build the approval prompt shows only the first 80 characters of a request while the whole payload is
+> sent, and the action runs against whichever tab is active at the moment you click rather than the
+> page the request named. 0.4.0 fixed both; 0.6.0 is current. Until the upload lands, install from
+> the release.
 
 **The extension is half the product.** It talks to a small Node server on your own machine;
 without that server the popup says *disconnected* and nothing else works. You need Node.js 20+
@@ -50,12 +58,19 @@ curl -LO https://github.com/yardworkdev/agentbridge/releases/latest/download/bri
 node bridge-server.mjs
 ```
 
-1. **Install the extension** — from the Chrome Web Store, or unpacked while developing:
-   - **Store:** use the install link at the top of this page.
-   - **Unpacked:** open `chrome://extensions`, enable **Developer mode** (top right),
+1. **Install the extension** — from the release (below), from the store, or unpacked from a checkout:
+   - **Release (use this today):** download
+     [`agentbridge-0.6.0-bundle.zip`](https://github.com/yardworkdev/agentbridge/releases/download/v0.6.0/agentbridge-0.6.0-bundle.zip),
+     unzip it somewhere you will keep it — the bundle carries both the extension and
+     `bridge-server.mjs` — then open `chrome://extensions`, turn on **Developer mode**, click
+     **Load unpacked** and pick the unzipped folder. Chrome may warn about developer-mode extensions
+     on startup; that is normal for an unpacked build.
+   - **Store:** serves 0.3.0 until the upload lands; see the note above.
+   - **Checkout:** open `chrome://extensions`, enable **Developer mode** (top right),
      click **Load unpacked** and select this folder.
 2. **Start the bridge server**
-   - Requires Node.js 20 or newer. No dependencies to install.
+   - Requires Node.js 20 or newer. No dependencies to install. The bundle above already contains
+     `bridge-server.mjs`; without the bundle, download it on its own (step above).
    - Run: `node bridge-server.mjs`
    - The first run writes two secrets to `~/.agentbridge/keys.json` (mode `600`) and
      prints them once: the **agent token** and the **extension key**. Later starts
