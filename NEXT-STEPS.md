@@ -10,7 +10,8 @@
 - **v0.4.0.** An approval is bound to a page: `inject` types at the caret through the input pipeline and is verified before `ok`, the prompt names the page and counts the whole payload.
 - **v0.3.0.** Server concurrency fixes (agents and pending requests keyed by unique connection id; duplicate request id → `busy` instead of misrouting).
 - **Tested:** server self-test 8/8 · stress suite 18/18 (strict, 0 findings) · E2E in real Chrome 9/9.
-- Published on the Chrome Web Store.
+- Published on the Chrome Web Store at **0.3.0 (updated 22 August 2026, 17 users)**; the 0.6.0
+  upload below is still pending, and the README now sends new installs to the release instead.
 
 ## Run & test
 

@@ -15,7 +15,9 @@ The extension is useless without the server, and the server is useless without t
    an **agent token** and an **extension key**. Leave it running.
 
 3. **Load the extension.** Open `chrome://extensions`, turn on **Developer mode**, click
-   **Load unpacked**, and choose this same folder. (Or install it from the Chrome Web Store.)
+   **Load unpacked**, and choose this same folder. Use this bundle rather than the Chrome Web
+   Store: the listing still serves 0.3.0 from August 2026, and that build's approval prompt can be
+   made to type into a page you did not approve.
 
 4. **Paste the extension key** into the AgentBridge popup and click **Save token**. The popup
    turns green: *Bridge: connected*.
