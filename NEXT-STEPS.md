@@ -44,7 +44,7 @@ step; this document does not establish the live store's current version.
 
 1. Download [agentbridge-0.6.1.zip](https://github.com/yardworkdev/agentbridge/releases/download/v0.6.1/agentbridge-0.6.1.zip).
    This is the extension-only asset, **not** `agentbridge-0.6.1-bundle.zip`.
-   SHA-256: `PENDING`.
+   SHA-256: `5048a36ba4db03dcb3148fe9d6d38fd7bf7d45bbd38729ca97fc9b0816d6a249`.
    The downloaded manifest declares `0.6.1`; the JavaScript, HTML and icons are byte-identical
    to the v0.6.0 package — only `manifest.json` (version) and the bundled docs changed.
 2. Upload that ZIP as the new package. Do not upload 0.5.1 or 0.5.2.
