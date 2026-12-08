@@ -1,6 +1,6 @@
 # AgentBridge — Chrome Web Store Listing
 
-- **Version:** 0.6.0
+- **Version:** 0.6.1
 - **Price:** Free
 - **Developer:** YardWork — https://yardwork.dev
 
@@ -68,7 +68,7 @@ drove a real bridge and a real WebSocket agent — composed at 1280×800.
 ## What's new (paste into the store's "What's new" field)
 
 ```
-Version 0.6.0 — every approval now means exactly what it says.
+Version 0.6.1 — every approval now means exactly what it says.
 
 • The prompt names the page and the tab it was asked for. If you switch tabs before
 answering, nothing runs — you are told, instead of the action landing somewhere else.
