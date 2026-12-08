@@ -2,9 +2,9 @@
 
 Free local bridge: AI agents attach to your Chrome browser and read the active tab,
 read/write the clipboard, and inject text — with your explicit approval on every action.
-Version 0.6.0. Made by YardWork (https://yardwork.dev).
+Version 0.6.1. Made by YardWork (https://yardwork.dev).
 
-**Install [0.6.0 from the release](https://github.com/yardworkdev/agentbridge/releases/tag/v0.6.0)** ·
+**Install [0.6.1 from the release](https://github.com/yardworkdev/agentbridge/releases/tag/v0.6.1)** ·
 [Chrome Web Store](https://chromewebstore.google.com/detail/agentbridge-%E2%80%94-connect-ai/empaehmlgclgkljpjeaemefoeafalfal)
 (still serves 0.3.0 — read [Install](#install)) ·
 [MIT licensed](LICENSE) · [Protocol](PROTOCOL.md) · [Privacy](https://yardwork.dev/agentbridge/privacy.html)
@@ -41,12 +41,12 @@ Every agent action requires an explicit human approval in the extension.
 
 ## Install
 
-Two ways in: the **0.6.0 release** (use this today), or the **Chrome Web Store** (behind — see the note).
+Two ways in: the **0.6.1 release** (use this today), or the **Chrome Web Store** (behind — see the note).
 
 > **The store listing is three months behind.** It still serves 0.3.0, updated 22 August 2026. In that
 > build the approval prompt shows only the first 80 characters of a request while the whole payload is
 > sent, and the action runs against whichever tab is active at the moment you click rather than the
-> page the request named. 0.4.0 fixed both; 0.6.0 is current. Until the upload lands, install from
+> page the request named. 0.4.0 fixed both; 0.6.1 is current. Until the upload lands, install from
 > the release.
 
 **The extension is half the product.** It talks to a small Node server on your own machine;
@@ -60,7 +60,7 @@ node bridge-server.mjs
 
 1. **Install the extension** — from the release (below), from the store, or unpacked from a checkout:
    - **Release (use this today):** download
-     [`agentbridge-0.6.0-bundle.zip`](https://github.com/yardworkdev/agentbridge/releases/download/v0.6.0/agentbridge-0.6.0-bundle.zip),
+     [`agentbridge-0.6.1-bundle.zip`](https://github.com/yardworkdev/agentbridge/releases/download/v0.6.1/agentbridge-0.6.1-bundle.zip),
      unzip it somewhere you will keep it — the bundle carries both the extension and
      `bridge-server.mjs` — then open `chrome://extensions`, turn on **Developer mode**, click
      **Load unpacked** and pick the unzipped folder. Chrome may warn about developer-mode extensions

@@ -2,7 +2,9 @@
 
 ## Status
 
-- **v0.6.0.** Current GitHub release and extension manifest. Download the extension-only store asset below; do not upload an older package or the bridge bundle.
+- **v0.6.1.** Current GitHub release and extension manifest. Same code as 0.6.0 — the bump ships the
+  corrected bundled install docs, because the published `v0.6.0` zip still carries the old START-HERE
+  that pointed at the store. Download the extension-only store asset below; do not upload an older package or the bridge bundle.
 
 - **v0.5.1.** the same product as 0.5.0, packaged after the copy pass — the two
   most important buttons no longer carry emoji — so the store upload matches the repo.
@@ -10,7 +12,7 @@
 - **v0.4.0.** An approval is bound to a page: `inject` types at the caret through the input pipeline and is verified before `ok`, the prompt names the page and counts the whole payload.
 - **v0.3.0.** Server concurrency fixes (agents and pending requests keyed by unique connection id; duplicate request id → `busy` instead of misrouting).
 - **Tested:** server self-test 8/8 · stress suite 18/18 (strict, 0 findings) · E2E in real Chrome 9/9.
-- Published on the Chrome Web Store at **0.3.0 (updated 22 August 2026, 17 users)**; the 0.6.0
+- Published on the Chrome Web Store at **0.3.0 (updated 22 August 2026, 17 users)**; the 0.6.1
   upload below is still pending, and the README now sends new installs to the release instead.
 
 ## Run & test
@@ -37,25 +39,27 @@ Use the path printed by the packer. Do not zip individual icon files with
 
 ## Pending — the store upload (owner's step)
 
-The current GitHub package is **0.6.0**. Store submission remains the owner's
+The current GitHub package is **0.6.1**. Store submission remains the owner's
 step; this document does not establish the live store's current version.
 
-1. Download [agentbridge-0.6.0.zip](https://github.com/yardworkdev/agentbridge/releases/download/v0.6.0/agentbridge-0.6.0.zip).
-   This is the extension-only asset, **not** `agentbridge-0.6.0-bundle.zip`.
-   SHA-256: `a0546a9dcb79735ae0f635b44724100723bafb886a85450bb5b3abe104b02b25`.
-   The downloaded manifest declares `0.6.0`; every member matches source commit
-   `7d0d78520d1c8013dd0ef6ca507cc261bb0f4a64` and every manifest-referenced icon, worker and popup exists.
+1. Download [agentbridge-0.6.1.zip](https://github.com/yardworkdev/agentbridge/releases/download/v0.6.1/agentbridge-0.6.1.zip).
+   This is the extension-only asset, **not** `agentbridge-0.6.1-bundle.zip`.
+   SHA-256: `PENDING`.
+   The downloaded manifest declares `0.6.1`; the JavaScript, HTML and icons are byte-identical
+   to the v0.6.0 package — only `manifest.json` (version) and the bundled docs changed.
 2. Upload that ZIP as the new package. Do not upload 0.5.1 or 0.5.2.
-3. Paste the **What's new** block from the v0.6.0 `STORE-LISTING.md`.
+3. Paste the **What's new** block from the v0.6.1 `STORE-LISTING.md`.
 4. Upload `shots/store/01-approval.png`, `02-setup.png`, `03-done.png`,
-   in that order (1280×800), from the same source commit.
+   in that order (1280×800). They are real captures from v0.6.0; the popup renders
+   identically in 0.6.1 because no interface file changed.
 5. Review the store's permission/privacy fields and submit for review. This
    handoff does not submit anything or grant new publication permission.
 
 The local bridge is still required for use. `bridge-server.mjs` is available
-separately on the v0.6.0 release; it does not belong in the store upload.
+separately on the v0.6.1 release; it does not belong in the store upload.
 This handoff checks packaging and screenshot dimensions, not a new browser
-behavior test. The direct v0.6.0 browser/liveness proof remains separate.
+behavior test. The direct v0.6.0 browser/liveness proof remains valid because no
+behavior file changed in 0.6.1.
 
 ## Roadmap ideas
 
